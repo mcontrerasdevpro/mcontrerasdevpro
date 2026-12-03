@@ -29,7 +29,7 @@ Since 2024 I have been developing full stack applications with AI agents as a fr
 
 ### 🧠 Currently
 
-- 🤖 Studying **AI Engineering** at 4Geeks Academy (generative AI, LLM-based products)
+- 🤖 Studying **AI Engineering** at 4Geeks Academy — 8 modules completed so far: model training & **RAG**, **data pipelines**, **application telemetry**, architecture optimization, Docker and **AI agents** (OpenClaw, AI coding agents)
 - 🏗️ Improving **software architecture**: clean architecture, SOLID, moving monoliths towards services
 - 🧪 Strengthening **testing**: unit & integration tests against real databases
 - 🔁 Setting up **CI/CD** pipelines with GitHub Actions
@@ -62,7 +62,25 @@ Since 2024 I have been developing full stack applications with AI agents as a fr
 
 - 🤖 **AI Engineering** — 4Geeks Academy · *Sep 2026 – Feb 2027 (in progress)*
 - 💻 **Full Stack Developer Master's** (Full Stack & AI) — 4Geeks Academy · *Oct 2025 – May 2026*
-- 📜 **Full Stack con IA** certification — 4Geeks Academy · *May 2026*
+- 📜 **Full Stack Software Developer** (360 h) — 4Geeks Academy · *May 2026* · [verify](https://certificate.breatheco.de/52ca638577d48623c8237047b611da52d7b7c286)
+- 📜 **Full Stack con IA** (18 h) — 4Geeks Academy · *May 2026* · [verify](https://certificate.breatheco.de/03787e46c23e19dcf5bf41b3ea4ca8fd5513be85)
+
+<details>
+<summary><b>🤖 AI Engineering modules completed</b> — 8 certificates · 164 h · 4Geeks Academy</summary>
+
+| Module | Hours | Date | Certificate |
+| --- | --- | --- | --- |
+| Models Training & RAG | 50 h | Nov 2026 | [verify](https://certificate.4geeks.com/87ee7cb4e13166dd9af5572126d6d5979624ef9f) |
+| Implementing Data Pipelines | 25 h | Nov 2026 | [verify](https://certificate.4geeks.com/fc76dac3bc5c25c491cd90a197a60dc1bb711bc6) |
+| Application Telemetry | 25 h | Nov 2026 | [verify](https://certificate.4geeks.com/3922c6040d3c2ce4458943491611f69545eb1e55) |
+| Architecture Optimization | 20 h | Oct 2026 | [verify](https://certificate.4geeks.com/c5cda31b29db5c825ef2ed2e65a2d615cc88b305) |
+| Container Applications with Docker | 6 h | Oct 2026 | [verify](https://certificate.4geeks.com/49d2194a128f4ab49e3362f6577bf38f5183b1c6) |
+| Advanced Personal Assistants with OpenClaw | 20 h | Oct 2026 | [verify](https://certificate.4geeks.com/79835efa5411869c7e75201c52a9f4636b0cede3) |
+| Working with AI Coding Agents | 12 h | Oct 2026 | [verify](https://certificate.4geeks.com/38760515f26ad207df9c50f26a62e7edf2b3b1b1) |
+| Basic Personal Assistants with OpenClaw | 6 h | Oct 2026 | [verify](https://certificate.4geeks.com/fa123b0dce6dbeb70d992de88a506ea25e75ea14) |
+
+</details>
+
 - 📜 **GitHub Copilot** — Santander Open Academy · *Sep 2025*
 - 📈 **Business Creation & Management** — Impulso 06 · *2020*
 - 📜 **Digital Marketing Fundamentals** — Google · *2020*
@@ -110,6 +128,10 @@ Since 2024 I have been developing full stack applications with AI agents as a fr
 ![Whisper](https://img.shields.io/badge/Whisper-Speech--to--Text-412991?logo=openai&logoColor=white)
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white)
 ![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?logo=githubcopilot&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG-Vector_DBs-1F2937)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-Model_Training-1F2937)
+![Data Pipelines](https://img.shields.io/badge/Data_Pipelines-ETL-1F2937)
+![Observability](https://img.shields.io/badge/Observability-Telemetry-1F2937)
 
 **DevOps & Tooling**
 
@@ -267,4 +289,4 @@ Every repository is tagged by purpose, so each group is one click away.
 
 ---
 
-<p align="center"><sub>Last updated: November 2026</sub></p>
+<p align="center"><sub>Last updated: December 2026</sub></p>
